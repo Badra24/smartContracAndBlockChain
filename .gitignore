@@ -1,0 +1,26 @@
+# System
+.DS_Store
+.idea/
+.vscode/
+
+# Node (Contracts/Frontend)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Hardhat
+contracts/artifacts/
+contracts/cache/
+contracts/typechain-types/
+
+# Go (Backend)
+blockchain-backend/bin/
+blockchain-backend/main
+blockchain-backend/*.exe
+blockchain-backend/*.test
+
+
+# Env vars
+.env
+.env.local
+local_config.json
